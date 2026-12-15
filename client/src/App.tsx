@@ -13,6 +13,8 @@ import Listings from "@/pages/Listings";
 import Contact from "@/pages/Contact";
 import Resources from "@/pages/Resources";
 import Disclosure from "@/pages/Disclosure";
+import Privacy from "@/pages/Privacy";
+import Terms from "@/pages/Terms";
 
 function Router() {
   return (
@@ -24,6 +26,10 @@ function Router() {
       <Route path="/resources" component={Resources} />
       <Route path="/contact" component={Contact} />
       <Route path="/disclosure" component={Disclosure} />
+      <Route path="/privacy" component={Privacy} />
+      <Route path="/privacy-policy" component={Privacy} />
+      <Route path="/terms" component={Terms} />
+      <Route path="/terms-of-use" component={Terms} />
       <Route component={NotFound} />
     </Switch>
   );
